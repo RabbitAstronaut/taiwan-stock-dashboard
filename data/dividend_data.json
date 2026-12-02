@@ -1,12 +1,76 @@
 {
-  "updated_at": "2026-11-30",
-  "count": 17,
+  "updated_at": "2026-12-02",
+  "count": 25,
   "data": [
     {
       "stock_id": "00400A",
       "name": "主動國泰動能高息",
       "ex_date": "2026-12-03",
       "cash_div": 0.12,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "ex_date": "2026-12-09",
+      "cash_div": 0.138,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00713",
+      "name": "元大台灣高息低波",
+      "ex_date": "2026-12-16",
+      "cash_div": 1.25,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00730",
+      "name": "富邦臺灣優質高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.11,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00881",
+      "name": "國泰台灣科技龍頭",
+      "ex_date": "2026-12-11",
+      "cash_div": 4.6,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00900",
+      "name": "富邦特選高股息30",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.075,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00918",
+      "name": "大華優利高填息30",
+      "ex_date": "2026-12-15",
+      "cash_div": 1.75,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00919",
+      "name": "群益台灣精選高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 1.1,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00921",
+      "name": "兆豐龍頭等權重",
+      "ex_date": "2026-12-11",
+      "cash_div": 1.0,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -19,34 +83,50 @@
       "market": "上市"
     },
     {
-      "stock_id": "00946",
-      "name": "群益科技高息成長",
-      "ex_date": "2026-11-30",
-      "cash_div": 0.058,
+      "stock_id": "00943",
+      "name": "兆豐電子高息等權",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.35,
       "stock_div": 0.0,
       "market": "上市"
     },
     {
-      "stock_id": "00953B",
-      "name": "群益優選非投等債",
-      "ex_date": "2026-11-30",
-      "cash_div": 0.067,
+      "stock_id": "00944",
+      "name": "野村趨勢動能高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.109,
       "stock_div": 0.0,
       "market": "上市"
     },
     {
-      "stock_id": "00985B",
-      "name": "群益ESG投等債0-5",
-      "ex_date": "2026-11-30",
-      "cash_div": 0.053,
+      "stock_id": "00972",
+      "name": "野村日本動能高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.22,
       "stock_div": 0.0,
       "market": "上市"
     },
     {
-      "stock_id": "1437",
-      "name": "勤益控",
-      "ex_date": "2026-11-30",
-      "cash_div": 0.62465299,
+      "stock_id": "009802",
+      "name": "富邦旗艦50",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.189,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "009809",
+      "name": "富邦淨零ESG50",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.215,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00999A",
+      "name": "主動野村臺灣高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.29,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -71,14 +151,6 @@
       "name": "台積電",
       "ex_date": "2026-12-07",
       "cash_div": 7.00000137,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "3701",
-      "name": "大眾控",
-      "ex_date": "2026-12-01",
-      "cash_div": 0.19989298,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -119,14 +191,6 @@
       "name": "富威電力",
       "ex_date": "2026-12-08",
       "cash_div": 0.6067,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "7780",
-      "name": "大研生醫*",
-      "ex_date": "2026-12-01",
-      "cash_div": 0.14137263,
       "stock_div": 0.0,
       "market": "上市"
     },
