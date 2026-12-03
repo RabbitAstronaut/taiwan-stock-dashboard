@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02",
-  "count": 25,
+  "updated_at": "2026-12-03",
+  "count": 47,
   "data": [
     {
       "stock_id": "00400A",
       "name": "主動國泰動能高息",
       "ex_date": "2026-12-03",
-      "cash_div": 0.12,
+      "cash_div": 0.06,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -19,10 +19,26 @@
       "market": "上市"
     },
     {
+      "stock_id": "00404A",
+      "name": "主動聯博動能50",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.36,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "00713",
       "name": "元大台灣高息低波",
       "ex_date": "2026-12-16",
       "cash_div": 1.25,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00728",
+      "name": "第一金工業30",
+      "ex_date": "2026-12-15",
+      "cash_div": 0.77,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -43,10 +59,34 @@
       "market": "上市"
     },
     {
+      "stock_id": "00896",
+      "name": "中信綠能及電動車",
+      "ex_date": "2026-12-11",
+      "cash_div": 1.45,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "00900",
       "name": "富邦特選高股息30",
       "ex_date": "2026-12-11",
       "cash_div": 0.075,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00907",
+      "name": "永豐優息存股",
+      "ex_date": "2026-12-18",
+      "cash_div": 0.268,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00915",
+      "name": "凱基優選高股息30",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.6,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -75,6 +115,30 @@
       "market": "上市"
     },
     {
+      "stock_id": "00926",
+      "name": "凱基全球菁英55",
+      "ex_date": "2026-12-11",
+      "cash_div": 1.47,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00934",
+      "name": "中信成長高股息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.5,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00936",
+      "name": "台新永續高息中小",
+      "ex_date": "2026-12-10",
+      "cash_div": 0.16,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "00940",
       "name": "元大台灣價值高息",
       "ex_date": "2026-12-07",
@@ -99,6 +163,62 @@
       "market": "上市"
     },
     {
+      "stock_id": "00945B",
+      "name": "凱基美國非投等債",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.097,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00952",
+      "name": "凱基台灣AI50",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.12,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00961",
+      "name": "FT臺灣永續高息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.09,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00962",
+      "name": "台新AI優息動能",
+      "ex_date": "2026-12-10",
+      "cash_div": 0.08,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00963",
+      "name": "中信全球高股息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.1,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00964",
+      "name": "中信亞太高股息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.2,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00971",
+      "name": "野村美國研發龍頭",
+      "ex_date": "2026-12-11",
+      "cash_div": 1.0,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "00972",
       "name": "野村日本動能高息",
       "ex_date": "2026-12-11",
@@ -115,6 +235,14 @@
       "market": "上市"
     },
     {
+      "stock_id": "009803",
+      "name": "玉山市值動能50",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.9,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "009809",
       "name": "富邦淨零ESG50",
       "ex_date": "2026-12-11",
@@ -123,10 +251,58 @@
       "market": "上市"
     },
     {
+      "stock_id": "00981A",
+      "name": "主動統一台股增長",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.63,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00981T",
+      "name": "平衡凱基雙核收息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.082,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00982D",
+      "name": "主動富邦動態入息",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.052,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00983D",
+      "name": "主動富邦複合收益",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.061,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00991B",
+      "name": "貝萊德A級公司債",
+      "ex_date": "2026-12-11",
+      "cash_div": 0.073,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
       "stock_id": "00999A",
       "name": "主動野村臺灣高息",
       "ex_date": "2026-12-11",
       "cash_div": 0.29,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "1707",
+      "name": "葡萄王",
+      "ex_date": "2026-12-24",
+      "cash_div": 1.9,
       "stock_div": 0.0,
       "market": "上市"
     },
