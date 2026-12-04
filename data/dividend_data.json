@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-03",
-  "count": 47,
+  "updated_at": "2026-12-04",
+  "count": 48,
   "data": [
-    {
-      "stock_id": "00400A",
-      "name": "主動國泰動能高息",
-      "ex_date": "2026-12-03",
-      "cash_div": 0.06,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
     {
       "stock_id": "00401A",
       "name": "主動摩根台灣鑫收",
@@ -23,6 +15,30 @@
       "name": "主動聯博動能50",
       "ex_date": "2026-12-11",
       "cash_div": 0.36,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00710B",
+      "name": "復華彭博非投等債",
+      "ex_date": "2026-12-14",
+      "cash_div": 0.39,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00711B",
+      "name": "復華彭博新興債",
+      "ex_date": "2026-12-14",
+      "cash_div": 0.2,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00712",
+      "name": "復華富時不動產",
+      "ex_date": "2026-12-14",
+      "cash_div": 0.2,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -119,6 +135,14 @@
       "name": "凱基全球菁英55",
       "ex_date": "2026-12-11",
       "cash_div": 1.47,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00929",
+      "name": "復華台灣科技優息",
+      "ex_date": "2026-12-14",
+      "cash_div": 0.38,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -331,26 +355,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "4414",
-      "name": "如興",
-      "ex_date": "2026-12-03",
-      "cash_div": 0.00915,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "4912",
-      "name": "聯德控股-KY",
-      "ex_date": "2026-12-03",
-      "cash_div": 1.0,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "6277",
-      "name": "宏正",
-      "ex_date": "2026-12-03",
-      "cash_div": 2.3,
+      "stock_id": "3040",
+      "name": "遠見",
+      "ex_date": "2026-12-14",
+      "cash_div": 3.5,
       "stock_div": 0.0,
       "market": "上市"
     },
