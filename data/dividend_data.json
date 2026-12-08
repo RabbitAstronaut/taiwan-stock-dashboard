@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07",
-  "count": 48,
+  "updated_at": "2026-12-08",
+  "count": 46,
   "data": [
     {
       "stock_id": "00401A",
@@ -159,14 +159,6 @@
       "name": "台新永續高息中小",
       "ex_date": "2026-12-10",
       "cash_div": 0.16,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00940",
-      "name": "元大台灣價值高息",
-      "ex_date": "2026-12-07",
-      "cash_div": 0.06,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -347,14 +339,6 @@
       "market": "上市"
     },
     {
-      "stock_id": "2330",
-      "name": "台積電",
-      "ex_date": "2026-12-07",
-      "cash_div": 7.00000137,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "3040",
       "name": "遠見",
       "ex_date": "2026-12-14",
@@ -363,10 +347,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "6438",
-      "name": "迅得",
-      "ex_date": "2026-12-07",
-      "cash_div": 3.0,
+      "stock_id": "5306",
+      "name": "桂盟",
+      "ex_date": "2026-12-16",
+      "cash_div": 1.24776273,
       "stock_div": 0.0,
       "market": "上市"
     },
