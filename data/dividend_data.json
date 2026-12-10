@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-08",
-  "count": 46,
+  "updated_at": "2026-12-10",
+  "count": 44,
   "data": [
-    {
-      "stock_id": "00401A",
-      "name": "主動摩根台灣鑫收",
-      "ex_date": "2026-12-09",
-      "cash_div": 0.138,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
     {
       "stock_id": "00404A",
       "name": "主動聯博動能50",
@@ -126,7 +118,7 @@
       "stock_id": "00921",
       "name": "兆豐龍頭等權重",
       "ex_date": "2026-12-11",
-      "cash_div": 1.0,
+      "cash_div": 0.8,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -166,7 +158,7 @@
       "stock_id": "00943",
       "name": "兆豐電子高息等權",
       "ex_date": "2026-12-11",
-      "cash_div": 0.35,
+      "cash_div": 0.22,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -331,11 +323,11 @@
       "market": "上市"
     },
     {
-      "stock_id": "2236",
-      "name": "百達-KY",
-      "ex_date": "2026-12-08",
-      "cash_div": 0.38667858,
-      "stock_div": 0.24167423,
+      "stock_id": "2753",
+      "name": "八方雲集",
+      "ex_date": "2026-12-18",
+      "cash_div": 4.95238093,
+      "stock_div": 0.0,
       "market": "上市"
     },
     {
@@ -351,14 +343,6 @@
       "name": "桂盟",
       "ex_date": "2026-12-16",
       "cash_div": 1.24776273,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "6994",
-      "name": "富威電力",
-      "ex_date": "2026-12-08",
-      "cash_div": 0.6067,
       "stock_div": 0.0,
       "market": "上市"
     },
