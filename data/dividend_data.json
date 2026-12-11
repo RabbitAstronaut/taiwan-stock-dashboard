@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10",
-  "count": 44,
+  "updated_at": "2026-12-11",
+  "count": 43,
   "data": [
     {
       "stock_id": "00404A",
@@ -147,14 +147,6 @@
       "market": "上市"
     },
     {
-      "stock_id": "00936",
-      "name": "台新永續高息中小",
-      "ex_date": "2026-12-10",
-      "cash_div": 0.16,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "00943",
       "name": "兆豐電子高息等權",
       "ex_date": "2026-12-11",
@@ -191,14 +183,6 @@
       "name": "FT臺灣永續高息",
       "ex_date": "2026-12-11",
       "cash_div": 0.09,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00962",
-      "name": "台新AI優息動能",
-      "ex_date": "2026-12-10",
-      "cash_div": 0.08,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -319,6 +303,14 @@
       "name": "凱撒衛",
       "ex_date": "2026-12-16",
       "cash_div": 1.8,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "2474",
+      "name": "可成",
+      "ex_date": "2026-12-18",
+      "cash_div": 3.32143557,
       "stock_div": 0.0,
       "market": "上市"
     },
