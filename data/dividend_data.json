@@ -1,31 +1,7 @@
 {
-  "updated_at": "2026-12-12",
-  "count": 16,
+  "updated_at": "2026-12-15",
+  "count": 10,
   "data": [
-    {
-      "stock_id": "00710B",
-      "name": "復華彭博非投等債",
-      "ex_date": "2026-12-14",
-      "cash_div": 0.39,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00711B",
-      "name": "復華彭博新興債",
-      "ex_date": "2026-12-14",
-      "cash_div": 0.2,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00712",
-      "name": "復華富時不動產",
-      "ex_date": "2026-12-14",
-      "cash_div": 0.2,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
     {
       "stock_id": "00713",
       "name": "元大台灣高息低波",
@@ -55,14 +31,6 @@
       "name": "大華優利高填息30",
       "ex_date": "2026-12-15",
       "cash_div": 1.75,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00929",
-      "name": "復華台灣科技優息",
-      "ex_date": "2026-12-14",
-      "cash_div": 0.38,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -99,14 +67,6 @@
       "market": "上市"
     },
     {
-      "stock_id": "3040",
-      "name": "遠見",
-      "ex_date": "2026-12-14",
-      "cash_div": 3.5,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "5306",
       "name": "桂盟",
       "ex_date": "2026-12-16",
@@ -119,14 +79,6 @@
       "name": "聚賢研發-創",
       "ex_date": "2026-12-24",
       "cash_div": 1.98655216,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "8070",
-      "name": "長華*",
-      "ex_date": "2026-12-14",
-      "cash_div": 0.8,
       "stock_div": 0.0,
       "market": "上市"
     }
