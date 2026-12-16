@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15",
-  "count": 10,
+  "updated_at": "2026-12-16",
+  "count": 9,
   "data": [
     {
       "stock_id": "00713",
@@ -11,26 +11,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "00728",
-      "name": "第一金工業30",
-      "ex_date": "2026-12-15",
-      "cash_div": 0.77,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "00907",
       "name": "永豐優息存股",
       "ex_date": "2026-12-18",
       "cash_div": 0.268,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "00918",
-      "name": "大華優利高填息30",
-      "ex_date": "2026-12-15",
-      "cash_div": 1.75,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -47,6 +31,14 @@
       "name": "凱撒衛",
       "ex_date": "2026-12-16",
       "cash_div": 1.8,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "2247",
+      "name": "汎德永業",
+      "ex_date": "2026-12-24",
+      "cash_div": 5.0,
       "stock_div": 0.0,
       "market": "上市"
     },
