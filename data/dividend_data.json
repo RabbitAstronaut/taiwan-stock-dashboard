@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17",
-  "count": 7,
+  "updated_at": "2026-12-18",
+  "count": 9,
   "data": [
     {
       "stock_id": "00406A",
@@ -15,6 +15,22 @@
       "name": "永豐優息存股",
       "ex_date": "2026-12-18",
       "cash_div": 0.268,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00939",
+      "name": "統一台灣高息動能",
+      "ex_date": "2026-12-29",
+      "cash_div": 0.15,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00984D",
+      "name": "主動聯博全球非投",
+      "ex_date": "2026-12-29",
+      "cash_div": 0.085,
       "stock_div": 0.0,
       "market": "上市"
     },
