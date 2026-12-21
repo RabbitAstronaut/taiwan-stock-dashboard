@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18",
-  "count": 9,
+  "updated_at": "2026-12-21",
+  "count": 8,
   "data": [
     {
       "stock_id": "00406A",
@@ -11,18 +11,18 @@
       "market": "上市"
     },
     {
-      "stock_id": "00907",
-      "name": "永豐優息存股",
-      "ex_date": "2026-12-18",
-      "cash_div": 0.268,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "00939",
       "name": "統一台灣高息動能",
       "ex_date": "2026-12-29",
       "cash_div": 0.15,
+      "stock_div": 0.0,
+      "market": "上市"
+    },
+    {
+      "stock_id": "00946",
+      "name": "群益科技高息成長",
+      "ex_date": "2026-12-31",
+      "cash_div": 0.058,
       "stock_div": 0.0,
       "market": "上市"
     },
@@ -51,18 +51,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "2474",
-      "name": "可成",
-      "ex_date": "2026-12-18",
-      "cash_div": 3.32143557,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "2753",
-      "name": "八方雲集",
-      "ex_date": "2026-12-18",
-      "cash_div": 4.95238093,
+      "stock_id": "2454",
+      "name": "聯發科",
+      "ex_date": "2026-12-30",
+      "cash_div": 24.5,
       "stock_div": 0.0,
       "market": "上市"
     },
