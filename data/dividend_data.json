@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24",
-  "count": 12,
+  "updated_at": "2026-12-25",
+  "count": 9,
   "data": [
     {
       "stock_id": "00400A",
@@ -67,34 +67,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "1707",
-      "name": "葡萄王",
-      "ex_date": "2026-12-24",
-      "cash_div": 1.9,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "2247",
-      "name": "汎德永業",
-      "ex_date": "2026-12-24",
-      "cash_div": 5.0,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
       "stock_id": "2454",
       "name": "聯發科",
       "ex_date": "2026-12-30",
       "cash_div": 24.5,
-      "stock_div": 0.0,
-      "market": "上市"
-    },
-    {
-      "stock_id": "7631",
-      "name": "聚賢研發-創",
-      "ex_date": "2026-12-24",
-      "cash_div": 1.98655216,
       "stock_div": 0.0,
       "market": "上市"
     }
