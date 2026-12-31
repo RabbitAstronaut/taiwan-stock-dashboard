@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "count": 6,
   "data": [
     {
@@ -43,10 +43,10 @@
       "market": "上市"
     },
     {
-      "stock_id": "2454",
-      "name": "聯發科",
-      "ex_date": "2026-12-30",
-      "cash_div": 24.5,
+      "stock_id": "6931",
+      "name": "青松健康",
+      "ex_date": "2027-01-13",
+      "cash_div": 0.12,
       "stock_div": 0.0,
       "market": "上市"
     }
